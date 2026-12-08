@@ -36,7 +36,7 @@ This architectural comparison is supported by a comprehensive educational multim
 | Format | Episode / Title | Domain / Focus | Language | Duration | Direct YouTube Link |
 |:---:|---|---|:---:|:---:|---|
 | 📽️ **Video Guide** | [**Service Mesh vs. Kernel eBPF: Why Meshes Fail at Log Correlation & How OBI Solves It**](https://www.youtube.com/watch?v=weRUz_7BC_A) | Visual breakdown of network proxies vs Linux VFS syscalls | 🇺🇸 English *(CC 20+)* | `8:14` | [▶️ Watch Video](https://www.youtube.com/watch?v=weRUz_7BC_A) |
-| 🎙️ **Audio Podcast** | [**Podcast: Zero-Code Trace-Log Correlation: Service Mesh vs. Kernel eBPF (OBI)**](https://www.youtube.com/watch?v=qJUrpdWvHTs) | Complete 58m masterclass on socket boundaries, ztunnel/waypoint & VFS pipes | 🇺🇸 English *(CC 20+)* | `58:23` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=qJUrpdWvHTs) |
+| 🎙️ **Audio Podcast** | [**Podcast: Zero-Code Trace-Log Correlation: Service Mesh vs. Kernel eBPF (OBI)**](https://www.youtube.com/watch?v=7k1tBN4s21s) | Complete 58m masterclass on socket boundaries, ztunnel/waypoint & VFS pipes | 🇺🇸 English *(CC 20+)* | `58:23` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=7k1tBN4s21s) |
 | 🎙️ **Audio Podcast** | [**Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI)**](https://www.youtube.com/watch?v=kP_FrCcn_jE) | Frontera del Service Mesh, kernel VFS, W3C traceparent y frontend | 🇪🇸 Spanish *(CC 20+)* | `12:50` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=kP_FrCcn_jE) |
 | ⚡ **Technical Short** | [**Why Service Meshes Fail at Log Correlation: Network Perimeter vs Kernel eBPF**](https://www.youtube.com/shorts/g-mkqDaklMQ) | 77-second breakdown of network perimeter limits vs kernel VFS interception | 🇺🇸 English *(CC 20+)* | `1:17` | [▶️ Watch Short](https://www.youtube.com/shorts/g-mkqDaklMQ) |
 | ⚡ **Technical Short** | [**Por Qué Combinar Service Mesh y eBPF: Observabilidad Completa sin Puntos Ciegos**](https://www.youtube.com/shorts/3SfLjZ0hHno) | Sinergia de red y kernel en resolución instantánea de incidentes | 🇪🇸 Spanish *(CC 20+)* | `1:02` | [▶️ Ver Short](https://www.youtube.com/shorts/3SfLjZ0hHno) |
@@ -76,7 +76,7 @@ This architectural comparison is supported by a comprehensive educational multim
 > #OpenTelemetry #eBPF #ServiceMesh #Istio #AmbientMesh #Observability #Kubernetes #SRE #DevOps #DistributedTracing
 
 #### 2. Architecture Podcast: Zero-Code Trace-Log Correlation: Service Mesh vs. Kernel eBPF (OBI)
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=qJUrpdWvHTs](https://www.youtube.com/watch?v=qJUrpdWvHTs)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=7k1tBN4s21s](https://www.youtube.com/watch?v=7k1tBN4s21s)
 - ⏱️ **Duration**: 58:23
 - 🏷️ **Domain**: Service Mesh vs Kernel eBPF Observability & Full-Stack Synergy
 - 📝 **Full Description**:

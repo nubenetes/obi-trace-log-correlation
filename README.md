@@ -476,15 +476,15 @@ This repository includes a comprehensive multi-format educational series synthes
 
 | # | Format | Podcast Episode | Domain / Focus | Origin Language | Duration | Direct YouTube Link |
 |---|:---:|---|---|:---:|:---:|---|
-| 1 | 🎙️ Audio Podcast | [**Podcast: Zero-Code Trace-Log Correlation with OpenTelemetry eBPF (OBI) Deep Dive**](https://www.youtube.com/watch?v=QUSwbpEERlI) | Complete Architecture, Kernel Hooks & SRE Triage | 🇺🇸 English *(CC 20+)* | `47:47` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=QUSwbpEERlI) |
+| 1 | 🎙️ Audio Podcast | [**Podcast: Zero-Code Trace-Log Correlation with OpenTelemetry eBPF (OBI) Deep Dive**](https://www.youtube.com/watch?v=7BozVcZS6n8) | Complete Architecture, Kernel Hooks & SRE Triage | 🇺🇸 English *(CC 20+)* | `47:47` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=7BozVcZS6n8) |
 | 2 | 🎙️ Audio Podcast | [**Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI**](https://www.youtube.com/watch?v=mpSVsUIpaMc) | Arquitectura Kernel, Filtrado NUL y Producción | 🇪🇸 Spanish *(CC 20+)* | `21:37` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=mpSVsUIpaMc) |
-| 3 | 🎙️ Audio Podcast | [**Podcast: Zero-Code Trace-Log Correlation: Service Mesh vs. Kernel eBPF (OBI)**](https://www.youtube.com/watch?v=qJUrpdWvHTs) | Service Mesh vs Kernel eBPF & Full-Stack Synergy | 🇺🇸 English *(CC 20+)* | `58:23` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=qJUrpdWvHTs) |
+| 3 | 🎙️ Audio Podcast | [**Podcast: Zero-Code Trace-Log Correlation: Service Mesh vs. Kernel eBPF (OBI)**](https://www.youtube.com/watch?v=7k1tBN4s21s) | Service Mesh vs Kernel eBPF & Full-Stack Synergy | 🇺🇸 English *(CC 20+)* | `58:23` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=7k1tBN4s21s) |
 | 4 | 🎙️ Audio Podcast | [**Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI)**](https://www.youtube.com/watch?v=kP_FrCcn_jE) | Service Mesh vs eBPF, Frontend W3C y Sinergia | 🇪🇸 Spanish *(CC 20+)* | `12:50` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=kP_FrCcn_jE) |
-| 5 | 🎙️ Audio Podcast | [**Podcast: How eBPF Correlates Traces and Logs: Kernel Mechanics Deep Dive**](https://www.youtube.com/watch?v=D5gHANofzQQ) | Socket Ingress, VFS Pipes & Real-Time Triage | 🇺🇸 English *(CC 20+)* | `55:20` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=D5gHANofzQQ) |
+| 5 | 🎙️ Audio Podcast | [**Podcast: How eBPF Correlates Traces and Logs: Kernel Mechanics Deep Dive**](https://www.youtube.com/watch?v=6GkFviRsaHY) | Socket Ingress, VFS Pipes & Real-Time Triage | 🇺🇸 English *(CC 20+)* | `55:20` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=6GkFviRsaHY) |
 | 6 | 🎙️ Audio Podcast | [**Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código**](https://www.youtube.com/watch?v=5XYbAeKnSLs) | Triage de Guardia 2 AM, Syscalls y Filtros NUL | 🇪🇸 Spanish *(CC 20+)* | `25:26` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=5XYbAeKnSLs) |
-| 7 | 🎙️ Audio Podcast | [**Podcast: Correlating Browser Clicks with Kernel Logs: Full-Stack OBI Deep Dive**](https://www.youtube.com/watch?v=YKPsm3iLVmk) | Conversational Blueprint: From Browser Sandbox to Kernel Stamping | 🇺🇸 English *(CC 20+)* | `22:34` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=YKPsm3iLVmk) |
+| 7 | 🎙️ Audio Podcast | [**Podcast: Correlating Browser Clicks with Kernel Logs: Full-Stack OBI Deep Dive**](https://www.youtube.com/watch?v=VmQCXyA5Mvs) | Conversational Blueprint: From Browser Sandbox to Kernel Stamping | 🇺🇸 English *(CC 20+)* | `22:34` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=VmQCXyA5Mvs) |
 | 8 | 🎙️ Audio Podcast | [**Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry OBI**](https://www.youtube.com/watch?v=6Yvs6DSSUdI) | Analogía Postal, Frontera del Navegador y Trazabilidad Full-Stack | 🇪🇸 Spanish *(CC 20+)* | `24:04` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=6Yvs6DSSUdI) |
-| 9 | 🎙️ Audio Podcast | [**Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks**](https://www.youtube.com/watch?v=JVHBUMxBpDY) | RED Metrics, Kernel Telemetry, Exemplars & 2 AM Runbook | 🇺🇸 English *(CC 20+)* | `43:58` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=JVHBUMxBpDY) |
+| 9 | 🎙️ Audio Podcast | [**Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks**](https://www.youtube.com/watch?v=O7h70cHnTOM) | RED Metrics, Kernel Telemetry, Exemplars & 2 AM Runbook | 🇺🇸 English *(CC 20+)* | `43:58` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=O7h70cHnTOM) |
 | 10 | 🎙️ Audio Podcast | [**Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM**](https://www.youtube.com/watch?v=I3iPK1lsINw) | Métricas RED, Salud del Kernel, Exemplars y Alertas 2 AM | 🇪🇸 Spanish *(CC 20+)* | `23:58` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=I3iPK1lsINw) |
 
 ### 🎬 Full-Length Technical Deep Dives (Videos)
@@ -2423,7 +2423,7 @@ Below are the direct links and full descriptions for each session.
 <br/>
 
 #### 1. Podcast: Zero-Code Trace-Log Correlation with OpenTelemetry eBPF (OBI) Deep Dive
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=QUSwbpEERlI](https://www.youtube.com/watch?v=QUSwbpEERlI)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=7BozVcZS6n8](https://www.youtube.com/watch?v=7BozVcZS6n8)
 - ⏱️ **Duration**: 47:47
 - 🏷️ **Domain**: Complete Architecture Masterclass, Kernel Hooks & SRE Triage
 - 📝 **Full Description**:
@@ -2483,7 +2483,7 @@ Below are the direct links and full descriptions for each session.
 > #OpenTelemetry #eBPF #Observability #Podcast #Kubernetes #DistributedTracing #SRE #DevOps #CloudNative #Microservicios
 
 #### 3. Podcast: Zero-Code Trace-Log Correlation: Service Mesh vs. Kernel eBPF (OBI)
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=qJUrpdWvHTs](https://www.youtube.com/watch?v=qJUrpdWvHTs)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=7k1tBN4s21s](https://www.youtube.com/watch?v=7k1tBN4s21s)
 - ⏱️ **Duration**: 58:23
 - 🏷️ **Domain**: Service Mesh vs Kernel eBPF Observability & Full-Stack Synergy
 - 📝 **Full Description**:
@@ -2542,7 +2542,7 @@ Below are the direct links and full descriptions for each session.
 > #OpenTelemetry #eBPF #ServiceMesh #Istio #AmbientMesh #Observabilidad #Kubernetes #SRE #DevOps #DistributedTracing #Podcast
 
 #### 5. Podcast: How eBPF Correlates Traces and Logs: Kernel Mechanics Deep Dive
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=D5gHANofzQQ](https://www.youtube.com/watch?v=D5gHANofzQQ)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=6GkFviRsaHY](https://www.youtube.com/watch?v=6GkFviRsaHY)
 - ⏱️ **Duration**: 55:20
 - 🏷️ **Domain**: Socket Ingress, VFS Pipes & Real-Time Triage
 - 📝 **Full Description**:
@@ -2600,7 +2600,7 @@ Below are the direct links and full descriptions for each session.
 > #OpenTelemetry #eBPF #Observabilidad #Podcast #Kubernetes #DistributedTracing #SRE #DevOps #CloudNative #Microservicios
 
 #### 7. Podcast: Correlating Browser Clicks with Kernel Logs: Full-Stack OBI Deep Dive
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=YKPsm3iLVmk](https://www.youtube.com/watch?v=YKPsm3iLVmk)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=VmQCXyA5Mvs](https://www.youtube.com/watch?v=VmQCXyA5Mvs)
 - ⏱️ **Duration**: 22:34
 - 🏷️ **Domain**: Conversational Blueprint: From Browser Sandbox to Kernel Stamping
 - 📝 **Full Description**:
@@ -2658,7 +2658,7 @@ Below are the direct links and full descriptions for each session.
 > #OpenTelemetry #eBPF #Frontend #SSR #FullStack #Kubernetes #Observability #SRE #DevOps #Podcast
 
 #### 9. Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=JVHBUMxBpDY](https://www.youtube.com/watch?v=JVHBUMxBpDY)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=O7h70cHnTOM](https://www.youtube.com/watch?v=O7h70cHnTOM)
 - ⏱️ **Duration**: 43:58
 - 🏷️ **Domain**: Masterclass Podcast: RED Signals, Kernel Health, Exemplars, Multi-Cloud & Triage
 - 📝 **Full Description**:
