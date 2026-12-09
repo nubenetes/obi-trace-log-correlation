@@ -477,15 +477,15 @@ This repository includes a comprehensive multi-format educational series synthes
 | # | Format | Podcast Episode | Domain / Focus | Origin Language | Duration | Direct YouTube Link |
 |---|:---:|---|---|:---:|:---:|---|
 | 1 | 🎙️ Audio Podcast | [**Podcast: Zero-Code Trace-Log Correlation with OpenTelemetry eBPF (OBI) Deep Dive**](https://www.youtube.com/watch?v=7BozVcZS6n8) | Complete Architecture, Kernel Hooks & SRE Triage | 🇺🇸 English *(CC 20+)* | `47:47` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=7BozVcZS6n8) |
-| 2 | 🎙️ Audio Podcast | [**Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI**](https://www.youtube.com/watch?v=mpSVsUIpaMc) | Arquitectura Kernel, Filtrado NUL y Producción | 🇪🇸 Spanish *(CC 20+)* | `21:37` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=mpSVsUIpaMc) |
+| 2 | 🎙️ Audio Podcast | [**Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI**](https://www.youtube.com/watch?v=pJYsOar1bBE) | Arquitectura Kernel, Filtrado NUL y Producción | 🇪🇸 Spanish *(CC 20+)* | `21:37` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=pJYsOar1bBE) |
 | 3 | 🎙️ Audio Podcast | [**Podcast: Zero-Code Trace-Log Correlation: Service Mesh vs. Kernel eBPF (OBI)**](https://www.youtube.com/watch?v=7k1tBN4s21s) | Service Mesh vs Kernel eBPF & Full-Stack Synergy | 🇺🇸 English *(CC 20+)* | `58:23` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=7k1tBN4s21s) |
-| 4 | 🎙️ Audio Podcast | [**Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI)**](https://www.youtube.com/watch?v=kP_FrCcn_jE) | Service Mesh vs eBPF, Frontend W3C y Sinergia | 🇪🇸 Spanish *(CC 20+)* | `12:50` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=kP_FrCcn_jE) |
+| 4 | 🎙️ Audio Podcast | [**Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI)**](https://www.youtube.com/watch?v=Fm_idyBSdmM) | Service Mesh vs eBPF, Frontend W3C y Sinergia | 🇪🇸 Spanish *(CC 20+)* | `12:50` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=Fm_idyBSdmM) |
 | 5 | 🎙️ Audio Podcast | [**Podcast: How eBPF Correlates Traces and Logs: Kernel Mechanics Deep Dive**](https://www.youtube.com/watch?v=6GkFviRsaHY) | Socket Ingress, VFS Pipes & Real-Time Triage | 🇺🇸 English *(CC 20+)* | `55:20` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=6GkFviRsaHY) |
-| 6 | 🎙️ Audio Podcast | [**Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código**](https://www.youtube.com/watch?v=5XYbAeKnSLs) | Triage de Guardia 2 AM, Syscalls y Filtros NUL | 🇪🇸 Spanish *(CC 20+)* | `25:26` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=5XYbAeKnSLs) |
+| 6 | 🎙️ Audio Podcast | [**Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código**](https://www.youtube.com/watch?v=D0VUU8TPfYA) | Triage de Guardia 2 AM, Syscalls y Filtros NUL | 🇪🇸 Spanish *(CC 20+)* | `25:26` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=D0VUU8TPfYA) |
 | 7 | 🎙️ Audio Podcast | [**Podcast: Correlating Browser Clicks with Kernel Logs: Full-Stack OBI Deep Dive**](https://www.youtube.com/watch?v=VmQCXyA5Mvs) | Conversational Blueprint: From Browser Sandbox to Kernel Stamping | 🇺🇸 English *(CC 20+)* | `22:34` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=VmQCXyA5Mvs) |
-| 8 | 🎙️ Audio Podcast | [**Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry OBI**](https://www.youtube.com/watch?v=6Yvs6DSSUdI) | Analogía Postal, Frontera del Navegador y Trazabilidad Full-Stack | 🇪🇸 Spanish *(CC 20+)* | `24:04` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=6Yvs6DSSUdI) |
+| 8 | 🎙️ Audio Podcast | [**Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry OBI**](https://www.youtube.com/watch?v=619vRkOOQBQ) | Analogía Postal, Frontera del Navegador y Trazabilidad Full-Stack | 🇪🇸 Spanish *(CC 20+)* | `24:04` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=619vRkOOQBQ) |
 | 9 | 🎙️ Audio Podcast | [**Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks**](https://www.youtube.com/watch?v=O7h70cHnTOM) | RED Metrics, Kernel Telemetry, Exemplars & 2 AM Runbook | 🇺🇸 English *(CC 20+)* | `43:58` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=O7h70cHnTOM) |
-| 10 | 🎙️ Audio Podcast | [**Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM**](https://www.youtube.com/watch?v=I3iPK1lsINw) | Métricas RED, Salud del Kernel, Exemplars y Alertas 2 AM | 🇪🇸 Spanish *(CC 20+)* | `23:58` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=I3iPK1lsINw) |
+| 10 | 🎙️ Audio Podcast | [**Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM**](https://www.youtube.com/watch?v=E7WVRMtjptc) | Métricas RED, Salud del Kernel, Exemplars y Alertas 2 AM | 🇪🇸 Spanish *(CC 20+)* | `23:58` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=E7WVRMtjptc) |
 
 ### 🎬 Full-Length Technical Deep Dives (Videos)
 
@@ -2453,7 +2453,7 @@ Below are the direct links and full descriptions for each session.
 > #OpenTelemetry #eBPF #Observability #Podcast #Kubernetes #DistributedTracing #SRE #DevOps #CloudNative #Microservices
 
 #### 2. Podcast: Correlación Zero-Code de Logs y Trazas con eBPF y OpenTelemetry OBI
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=mpSVsUIpaMc](https://www.youtube.com/watch?v=mpSVsUIpaMc)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=pJYsOar1bBE](https://www.youtube.com/watch?v=pJYsOar1bBE)
 - ⏱️ **Duration**: 21:37
 - 🏷️ **Domain**: Arquitectura Kernel, Filtrado NUL y Producción
 - 📝 **Full Description**:
@@ -2513,7 +2513,7 @@ Below are the direct links and full descriptions for each session.
 > #OpenTelemetry #eBPF #ServiceMesh #Istio #AmbientMesh #Observability #Kubernetes #SRE #DevOps #DistributedTracing #Podcast
 
 #### 4. Podcast: Correlación Zero-Code de Logs y Trazas: Service Mesh vs. Kernel eBPF (OBI)
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=kP_FrCcn_jE](https://www.youtube.com/watch?v=kP_FrCcn_jE)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=Fm_idyBSdmM](https://www.youtube.com/watch?v=Fm_idyBSdmM)
 - ⏱️ **Duration**: 12:50
 - 🏷️ **Domain**: Service Mesh vs eBPF, Frontend W3C Context & Mutación de Memoria
 - 📝 **Full Description**:
@@ -2571,7 +2571,7 @@ Below are the direct links and full descriptions for each session.
 > #OpenTelemetry #eBPF #Observability #Podcast #Kubernetes #DistributedTracing #SRE #DevOps #CloudNative #SystemsEngineering
 
 #### 6. Podcast: Correlación de Trazas y Logs con eBPF: De la Alerta al Código
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=5XYbAeKnSLs](https://www.youtube.com/watch?v=5XYbAeKnSLs)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=D0VUU8TPfYA](https://www.youtube.com/watch?v=D0VUU8TPfYA)
 - ⏱️ **Duration**: 25:26
 - 🏷️ **Domain**: Triage de Guardia 2 AM, Syscalls y Filtros NUL
 - 📝 **Full Description**:
@@ -2629,7 +2629,7 @@ Below are the direct links and full descriptions for each session.
 > #OpenTelemetry #eBPF #Frontend #Podcast #Kubernetes #DistributedTracing #Observability #SRE #DevOps #Angular #React
 
 #### 8. Podcast: Observabilidad del Navegador al Kernel con eBPF y OpenTelemetry OBI
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=6Yvs6DSSUdI](https://www.youtube.com/watch?v=6Yvs6DSSUdI)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=619vRkOOQBQ](https://www.youtube.com/watch?v=619vRkOOQBQ)
 - ⏱️ **Duration**: 24:04
 - 🏷️ **Domain**: Analogía Postal, Frontera del Navegador y Trazabilidad Full-Stack
 - 📝 **Full Description**:
@@ -2694,7 +2694,7 @@ Below are the direct links and full descriptions for each session.
 > #OpenTelemetry #eBPF #Prometheus #Kubernetes #Grafana #Mimir #Observability #SRE #DevOps #CloudNative #Podcast #Exemplars
 
 #### 10. Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=I3iPK1lsINw](https://www.youtube.com/watch?v=I3iPK1lsINw)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=E7WVRMtjptc](https://www.youtube.com/watch?v=E7WVRMtjptc)
 - ⏱️ **Duration**: 23:58
 - 🏷️ **Domain**: Podcast en Español: Métricas RED, Salud del Kernel, Exemplars en Mimir y Alertas de Guardia
 - 📝 **Full Description**:

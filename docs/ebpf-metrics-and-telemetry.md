@@ -83,7 +83,7 @@ This guide is supported by dedicated educational audio-visual deep dives synthes
 | 📽️ **Video Guide** | [**Production OBI Metrics Blueprints: Multi-Cloud, GitOps Alerts & Boundaries**](https://www.youtube.com/watch?v=yEChUSX2NXc) | **Production Blueprints**: Multi-cloud K8s metrics, PrometheusRule CRDs & Decision Matrix | 🇺🇸 English *(CC 20+)* | `9:22` | [▶️ Watch Video](https://www.youtube.com/watch?v=yEChUSX2NXc) |
 | 📽️ **Video Guide** | [**Why eBPF Can't See Business Metrics: Protocol vs Domain Telemetry Guide**](https://www.youtube.com/watch?v=7nPi3z_tl90) | **Architectural Boundaries**: Protocol-level RED signals vs private application heap objects | 🇺🇸 English *(CC 20+)* | `2:31` | [▶️ Watch Video](https://www.youtube.com/watch?v=7nPi3z_tl90) |
 | 🎙️ **Audio Podcast** | [**Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks**](https://www.youtube.com/watch?v=O7h70cHnTOM) | **Masterclass Podcast**: RED signals, Exemplars, multi-cloud architectures & 2 AM runbook | 🇺🇸 English *(CC 20+)* | `43:58` | [▶️ Listen Podcast](https://www.youtube.com/watch?v=O7h70cHnTOM) |
-| 🎙️ **Audio Podcast** | [**Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM**](https://www.youtube.com/watch?v=I3iPK1lsINw) | **Podcast en Español**: Métricas RED, salud del kernel, Exemplars en Mimir y alertas de guardia | 🇪🇸 Spanish *(CC 20+)* | `23:58` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=I3iPK1lsINw) |
+| 🎙️ **Audio Podcast** | [**Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM**](https://www.youtube.com/watch?v=E7WVRMtjptc) | **Podcast en Español**: Métricas RED, salud del kernel, Exemplars en Mimir y alertas de guardia | 🇪🇸 Spanish *(CC 20+)* | `23:58` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=E7WVRMtjptc) |
 | ⚡ **Technical Short** | [**How Prometheus Exemplars Connect Spikes to Logs**](https://www.youtube.com/shorts/nhwv34F6Fa0) | **Exemplars Integration**: 1-click drill-down from metric spikes to traces and correlated logs | 🇺🇸 English *(CC 20+)* | `1:11` | [▶️ Watch Short](https://www.youtube.com/shorts/nhwv34F6Fa0) |
 | ⚡ **Technical Short** | [**Why eBPF Can't See Your Business Metrics**](https://www.youtube.com/shorts/Ja5gPK7KTK4) | **Architectural Boundaries**: Protocol-level RED metrics vs application business telemetry | 🇺🇸 English *(CC 20+)* | `1:23` | [▶️ Watch Short](https://www.youtube.com/shorts/Ja5gPK7KTK4) |
 
@@ -229,7 +229,7 @@ This guide is supported by dedicated educational audio-visual deep dives synthes
 > #OpenTelemetry #eBPF #Prometheus #Kubernetes #Grafana #Mimir #Observability #SRE #DevOps #CloudNative #Podcast #Exemplars
 
 #### 5. Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM (23:58)
-- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=I3iPK1lsINw](https://www.youtube.com/watch?v=I3iPK1lsINw)
+- 🔗 **Direct Link**: [https://www.youtube.com/watch?v=E7WVRMtjptc](https://www.youtube.com/watch?v=E7WVRMtjptc)
 - ⏱️ **Duration**: 23:58
 - 🏷️ **Domain**: Podcast en Español: Métricas RED, Salud del Kernel, Exemplars en Mimir y Alertas de Guardia
 - 📝 **Full Description**:
@@ -1038,7 +1038,7 @@ flowchart TD
 - [Production OBI Metrics Blueprints: Multi-Cloud, GitOps Alerts & Boundaries](https://www.youtube.com/watch?v=yEChUSX2NXc) — 9-minute production engineering guide covering OBI DaemonSets, multi-backend OTel Collector routing, GitOps PrometheusRule CRDs, and multi-cloud metrics (OpenShift, AKS, EKS, GKE, SigNoz).
 - [Why eBPF Can't See Business Metrics: Protocol vs Domain Telemetry Guide](https://www.youtube.com/watch?v=7nPi3z_tl90) — 2-minute architectural briefing explaining the boundary between kernel Ring 0 probes and private application heap objects.
 - [Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks](https://www.youtube.com/watch?v=O7h70cHnTOM) — 44-minute masterclass podcast exploring RED signals, kernel health, Exemplars, multi-cloud architectures, and 2 AM runbooks.
-- [Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM](https://www.youtube.com/watch?v=I3iPK1lsINw) — Episodio de 24 minutos en español analizando la generación de métricas RED, autodiagnóstico en puerto 8999 y resolución de alertas.
+- [Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM](https://www.youtube.com/watch?v=E7WVRMtjptc) — Episodio de 24 minutos en español analizando la generación de métricas RED, autodiagnóstico en puerto 8999 y resolución de alertas.
 - [How Prometheus Exemplars Connect Spikes to Logs](https://www.youtube.com/shorts/nhwv34F6Fa0) — Technical short explaining 1-click drill-down from latency spikes in Grafana directly to traces and correlated Loki logs.
 - [Why eBPF Can't See Your Business Metrics](https://www.youtube.com/shorts/Ja5gPK7KTK4) — Architectural short highlighting the boundary between kernel protocol telemetry and application-layer business metrics.
 

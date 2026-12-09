@@ -66,7 +66,7 @@ All video deep dives, technical shorts, and audio podcasts are published on the 
   - [Production OBI Metrics Blueprints: Multi-Cloud, GitOps Alerts & Boundaries](https://www.youtube.com/watch?v=yEChUSX2NXc) (`9:22`)
   - [Why eBPF Can't See Business Metrics: Protocol vs. Domain Telemetry](https://www.youtube.com/watch?v=7nPi3z_tl90) (`2:31`)
   - [Podcast: Zero-Code Observability with OpenTelemetry eBPF: Metrics, Exemplars & Runbooks](https://www.youtube.com/watch?v=O7h70cHnTOM) (`43:58`)
-  - [Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM](https://www.youtube.com/watch?v=I3iPK1lsINw) (`23:58`)
+  - [Podcast: Observabilidad SRE sin código con eBPF: Métricas RED, Exemplars y Alertas 2 AM](https://www.youtube.com/watch?v=E7WVRMtjptc) (`23:58`)
   - [How Prometheus Exemplars Connect Spikes to Logs](https://www.youtube.com/shorts/nhwv34F6Fa0) (`1:11`)
   - [Why eBPF Can't See Your Business Metrics](https://www.youtube.com/shorts/Ja5gPK7KTK4) (`1:23`)
 
